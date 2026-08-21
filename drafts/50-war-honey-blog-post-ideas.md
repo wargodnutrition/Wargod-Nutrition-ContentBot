@@ -8,33 +8,38 @@ Product notes for future full posts:
 - Pure Tupelo: caffeine-free companion; no live URL at list time — mention in copy, do not invent a product link
 - Hormone/T ideas: angle toward training consistency, sleep, and recovery fuel. Do not claim War Honey raises testosterone.
 
-Already drafted (avoid cloning titles): honey + exercise stack; 300 mg crash; recovery stack; kit/EDC honey packet; female warriors; vs gels/pre-workouts; 5 daily uses.
+Already drafted (avoid cloning titles): honey + exercise stack; 300 mg crash; recovery stack; kit/EDC honey packet; female warriors; vs gels/pre-workouts; 5 daily uses; #1 weigh-in fuel; #2 ruck/no shaker; #3 50 mg vs espresso; #4 grappler between matches; #5 magnesium story.
 
 ---
 
 ## The list
 
-### 1. War Honey Before the Bell: The Fighter’s Clean Weigh-In Fuel
+### 1. War Honey Before the Bell: The Fighter’s Clean Weigh-In Fuel — DRAFTED
+**Draft:** `war-honey-before-the-bell-weigh-in-fuel.html`  
 **Angle:** Position a single packet as the smarter fight-week / fight-day carb + 50 mg lift when you need composure, not a 300 mg buzz.  
 **Audience:** Amateur and pro fighters, coaches  
 **CTA:** War Honey singles (camp bag) + 12-pack (fight week)
 
-### 2. Ruck Fuel That Doesn’t Need a Shaker
+### 2. Ruck Fuel That Doesn’t Need a Shaker — DRAFTED
+**Draft:** `ruck-fuel-that-doesnt-need-a-shaker.html`  
 **Angle:** Why War Honey belongs in a ruck: liquid Tupelo, real carbohydrate, light guarana, zero mixing.  
 **Audience:** Veterans, rucking clubs, tactical athletes  
 **CTA:** 12-pack for the kit; singles as extras
 
-### 3. Why 50 mg of Guarana Beats a Second Espresso
+### 3. Why 50 mg of Guarana Beats a Second Espresso — DRAFTED
+**Draft:** `why-50mg-guarana-beats-second-espresso.html`  
 **Angle:** Confident case for a measured 50 mg lift plus honey versus stacking coffee and hoping for the best.  
 **Audience:** High-performers, shift workers  
 **CTA:** Morning ritual → 12-pack
 
-### 4. Grappler Gas Tank: Honey Between Matches
+### 4. Grappler Gas Tank: Honey Between Matches — DRAFTED
+**Draft:** `grappler-gas-tank-honey-between-matches.html`  
 **Angle:** Intra-tournament fuel that you can tear open on a chair, with Pure Tupelo if you already used War Honey pre-first match.  
 **Audience:** BJJ, wrestling, MMA  
 **CTA:** Singles in the gym bag; Pure Tupelo for extra rounds
 
-### 5. The Magnesium Story Warriors Actually Need
+### 5. The Magnesium Story Warriors Actually Need — DRAFTED
+**Draft:** `magnesium-story-warriors-actually-need.html`  
 **Angle:** Mag glycinate in the packet as a portable recovery nudge after heat and volume — pair with food, not folklore.  
 **Audience:** Grapplers, hot-gym athletes  
 **CTA:** 12-pack as the daily recovery packet
